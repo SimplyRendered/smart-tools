@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Plywood Cutting Layout</title>
+<meta name="description" content="Type the part sizes. It lays them out on 8 × 4 ft (or any) sheets with the saw kerf, shows how many sheets you really need and draws every cut piece.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: drafting sheet — title block header, input column + two drawings, data table below */
+:root{
+  --paper:#F2F3EF; --sheet:#FBFBF8; --ink:#1B2732; --ink-2:#4A5865; --rule:#D5D9D4; --grid:#E6E8E3;
+  --red:#C8432B; --blue:#2E66A6; --sun:#E09A1E; --shadow:rgba(27,39,50,.22);
+  --display:'Barlow Condensed','Arial Narrow',sans-serif; --body:'IBM Plex Sans',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#0E1A26; --sheet:#132233; --ink:#E4ECF2; --ink-2:#9DB0C0; --rule:#2A3D52; --grid:#1B2D40;
+  --red:#FF7A5C; --blue:#6FB0F0; --sun:#FFC04D; --shadow:rgba(140,190,240,.25); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0E1A26; --sheet:#132233; --ink:#E4ECF2; --ink-2:#9DB0C0; --rule:#2A3D52; --grid:#1B2D40;
+  --red:#FF7A5C; --blue:#6FB0F0; --sun:#FFC04D; --shadow:rgba(140,190,240,.25); color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:15px/1.5 var(--body);padding:16px;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+.sheet{max-width:1180px;margin:0 auto;background:var(--sheet);border:1.5px solid var(--ink);}
+.tb{display:grid;grid-template-columns:1fr auto;border-bottom:1.5px solid var(--ink)}
+.tb h1{font:700 clamp(30px,5vw,46px)/1 var(--display);letter-spacing:.01em;margin:0;padding:18px 20px 14px;text-transform:uppercase;text-wrap:balance}
+.tb h1 small{display:block;font:500 14px/1.4 var(--body);letter-spacing:0;text-transform:none;color:var(--ink-2);margin-top:6px}
+.tb .meta{display:grid;grid-template-columns:auto auto;border-left:1.5px solid var(--ink);font:12px/1.2 var(--mono)}
+.tb .meta div{padding:8px 12px;border-bottom:1px solid var(--rule);border-right:1px solid var(--rule)}
+.tb .meta b{display:block;font:600 10px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:4px}
+.main{display:grid;grid-template-columns:320px 1fr;}
+.inputs{border-right:1.5px solid var(--ink);padding:18px 20px;display:flex;flex-direction:column;gap:14px}
+label{display:flex;flex-direction:column;gap:5px;font:600 11px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+input,select{font:500 15px/1.2 var(--mono);color:var(--ink);background:var(--paper);border:1px solid var(--rule);padding:9px 10px;border-radius:0;width:100%}
+input:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+input[type=range]{padding:0;accent-color:var(--red)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+button{font:600 12px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;background:transparent;color:var(--ink);border:1px solid var(--ink);padding:8px 10px;cursor:pointer}
+button:hover{background:var(--ink);color:var(--sheet)}
+.time{font:500 28px/1 var(--mono);color:var(--red)}
+.views{display:grid;grid-template-columns:1fr 1fr;min-width:0}
+.view{padding:14px 16px 10px;min-width:0;border-bottom:1.5px solid var(--ink)}
+.view+.view{border-left:1px solid var(--rule)}
+.view h2,.data h2{font:600 20px/1 var(--display);text-transform:uppercase;letter-spacing:.04em;margin:0 0 8px;display:flex;justify-content:space-between;gap:8px}
+.view h2 span,.data h2 span{font:400 11px/1.6 var(--mono);color:var(--ink-2);text-transform:none;letter-spacing:0}
+svg{width:100%;height:auto;display:block}
+.readout{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1.5px solid var(--ink)}
+.readout div{padding:12px 16px;border-right:1px solid var(--rule)}
+.readout div:last-child{border-right:0}
+.readout b{display:block;font:600 10px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:6px}
+.readout span{font:500 24px/1 var(--mono);font-variant-numeric:tabular-nums}
+.readout .hi{color:var(--red)}
+.data{padding:14px 16px}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font:13px/1.3 var(--mono);font-variant-numeric:tabular-nums}
+th,td{padding:6px 10px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+th{font:600 10px/1.2 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+th:first-child,td:first-child{text-align:left}
+tr.now td{color:var(--red);font-weight:500}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:10px 16px;border-top:1.5px solid var(--ink);font:12px/1.4 var(--mono);color:var(--ink-2)}
+.note{font:12px/1.5 var(--body);color:var(--ink-2);margin:0}
+@media (max-width:900px){.main{grid-template-columns:1fr}.inputs{border-right:0;border-bottom:1.5px solid var(--ink)}}
+@media (max-width:640px){.views{grid-template-columns:1fr}.view+.view{border-left:0}.readout{grid-template-columns:repeat(2,1fr)}.readout div:nth-child(2){border-right:0}.readout div{border-bottom:1px solid var(--rule)}.tb{grid-template-columns:1fr}.tb .meta{border-left:0;border-top:1px solid var(--rule)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.dl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:12px 20px;border-bottom:1.5px solid var(--ink);background:var(--paper)}
+.dl a.btn{font:600 13px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;background:var(--red);color:#fff;text-decoration:none;padding:11px 14px;border:1px solid var(--red)}
+.dl a.btn:hover{background:var(--ink);border-color:var(--ink);color:var(--sheet)}
+.dl span{font:13px/1.4 var(--body);color:var(--ink-2);flex:1;min-width:180px}
+.dl a.more{font:500 13px/1 var(--mono);color:var(--blue)}
+
+:root{--ok:#2F8A57;--okbg:rgba(47,138,87,.12);--bad:#C8432B;--badbg:rgba(200,67,43,.10);--warn:#B7791F}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ok:#5FD08F;--okbg:rgba(95,208,143,.14);--bad:#FF7A5C;--badbg:rgba(255,122,92,.12);--warn:#F2B84B}}
+:root[data-theme="dark"]{--ok:#5FD08F;--okbg:rgba(95,208,143,.14);--bad:#FF7A5C;--badbg:rgba(255,122,92,.12);--warn:#F2B84B}
+.pill{display:inline-block;font:600 11px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;padding:5px 7px;border:1px solid currentColor}
+.pill.ok{color:var(--ok);background:var(--okbg)} .pill.bad{color:var(--bad);background:var(--badbg)} .pill.warn{color:var(--warn)}
+td.ok{color:var(--ok)} td.bad{color:var(--bad)}
+.readout .ok{color:var(--ok)} .readout .bad{color:var(--bad)}
+.view.full{grid-column:1/-1}
+.checks{list-style:none;margin:0;padding:0}
+.checks li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule);font:13px/1.35 var(--body)}
+.checks li span:first-child{min-width:0}
+select{appearance:auto}
+.prow{display:grid;grid-template-columns:22px 1fr 1fr .7fr;gap:6px;align-items:center;margin-bottom:6px}
+.prow input{padding:7px 6px;min-width:0}.prow.head span{font:600 10px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.key{font:600 13px/22px var(--mono);text-align:center;color:#111;width:22px;height:22px}
+.k0{background:#E8B567}.k1{background:#8CC7E8}.k2{background:#A9D88B}.k3{background:#E59BB4}.k4{background:#C3B0EA}.k5{background:#E7DD72}
+.view.full svg{max-height:620px}</style>
+</head>
+<body>
+<div class="sheet">
+  <header class="tb">
+    <h1>Plywood Cutting Layout<small>Type the part sizes. It lays them out on 8 × 4 ft (or any) sheets with the saw kerf, shows how many sheets you really need and draws every cut piece.</small></h1>
+    <div class="meta"><div><b>Sheet</b>T-68</div><div><b>Method</b>Guillotine packing</div><div><b>Units</b>mm</div><div><b>By</b>@smart_tools_every_week</div></div>
+  </header>
+  <div class="dl" id="dlbar"><a class="btn" href="plywood-cut.html" download="plywood-cut.html">⬇ Download this app</a><span>Free. One HTML file that works offline. Open it in any browser, no install or sign-up.</span><a class="more" href="../">More free tools →</a></div>
+  <div class="main">
+    <section class="inputs" aria-label="Inputs">
+
+      <label for="SH">Sheet
+        <select id="SH">
+          <option value="2440,1220" selected>8 × 4 ft · 2440 × 1220</option>
+          <option value="2135,1220">7 × 4 ft · 2135 × 1220</option>
+          <option value="1830,1220">6 × 4 ft · 1830 × 1220</option>
+          <option value="c">Custom</option>
+        </select>
+      </label>
+      <div class="row">
+        <label for="SL">Sheet length<input id="SL" type="number" step="5" value="2440"></label>
+        <label for="SW">Sheet width<input id="SW" type="number" step="5" value="1220"></label>
+      </div>
+      <div class="row">
+        <label for="KF">Saw kerf mm<input id="KF" type="number" step="0.5" value="3"></label>
+        <label for="TR">Edge trim mm<input id="TR" type="number" step="1" value="0"></label>
+      </div>
+      <label for="GR">Grain
+        <select id="GR"><option value="free" selected>Parts may be turned</option><option value="lock">Keep length along the grain</option></select>
+      </label>
+      <div class="parts"><div class="prow head"><span></span><span>Length</span><span>Width</span><span>Qty</span></div>
+      <div class="prow"><span class="key k0">A</span><input id="LA" type="number" step="1" value="2100" aria-label="Part A Side length mm"><input id="WA" type="number" step="1" value="580" aria-label="Part A Side width mm"><input id="QA" type="number" step="1" value="2" aria-label="Part A Side quantity"></div>
+      <div class="prow"><span class="key k1">B</span><input id="LB" type="number" step="1" value="1764" aria-label="Part B Top / base length mm"><input id="WB" type="number" step="1" value="580" aria-label="Part B Top / base width mm"><input id="QB" type="number" step="1" value="2" aria-label="Part B Top / base quantity"></div>
+      <div class="prow"><span class="key k2">C</span><input id="LC" type="number" step="1" value="870" aria-label="Part C Shelf length mm"><input id="WC" type="number" step="1" value="560" aria-label="Part C Shelf width mm"><input id="QC" type="number" step="1" value="4" aria-label="Part C Shelf quantity"></div>
+      <div class="prow"><span class="key k3">D</span><input id="LD" type="number" step="1" value="2000" aria-label="Part D Partition length mm"><input id="WD" type="number" step="1" value="560" aria-label="Part D Partition width mm"><input id="QD" type="number" step="1" value="1" aria-label="Part D Partition quantity"></div>
+      <div class="prow"><span class="key k4">E</span><input id="LE" type="number" step="1" value="0" aria-label="Part E Part E length mm"><input id="WE" type="number" step="1" value="0" aria-label="Part E Part E width mm"><input id="QE" type="number" step="1" value="0" aria-label="Part E Part E quantity"></div>
+      <div class="prow"><span class="key k5">F</span><input id="LF" type="number" step="1" value="0" aria-label="Part F Part F length mm"><input id="WF" type="number" step="1" value="0" aria-label="Part F Part F width mm"><input id="QF" type="number" step="1" value="0" aria-label="Part F Part F quantity"></div>
+      </div>
+      <p class="note">A side, B top / base, C shelf, D partition, E and F spare. Set quantity 0 to skip a row. Up to 60 of each part.</p>
+
+    </section>
+    <section style="min-width:0">
+
+      <div class="readout">
+        <div><b>Sheets needed</b><span id="oS" class="hi">–</span></div>
+        <div><b>By area only</b><span id="oA">–</span></div>
+        <div><b>Sheet used</b><span id="oU">–</span></div>
+        <div><b>Parts placed</b><span id="oP">–</span></div>
+      </div>
+      <div class="views">
+        <div class="view full"><h2>Cutting layout <span id="vL"></span></h2><svg id="sv" viewBox="0 0 600 340" role="img" aria-label="Sheets with every part drawn in position"></svg></div>
+      </div>
+      <div class="data"><h2>Cut list <span id="dtL"></span></h2><div class="tablewrap"><table><thead><tr><th>Part</th><th>Size mm</th><th>Qty</th><th>Area m²</th><th>On sheets</th></tr></thead><tbody id="tb"></tbody></table></div></div>
+      <div class="data" style="border-top:1.5px solid var(--ink)"><h2>Sheet by sheet <span>kerf counted</span></h2><div class="tablewrap"><table><thead><tr><th>Sheet</th><th>Parts</th><th>Used %</th><th>Left over m²</th></tr></thead><tbody id="t2"></tbody></table></div></div>
+
+    </section>
+  </div>
+  <footer class="foot"><span>Free tool · @smart_tools_every_week · simplyrendered.github.io/smart-tools · built with Claude</span><span>Geometry only. Parts are placed with straight edge-to-edge (guillotine) cuts, as on a panel saw, adding the saw kerf between neighbours. The tool tries many part orders and keeps the layout with the fewest sheets; it is a good layout, not a proof of the smallest possible. 'By area' is total part area ÷ sheet area, rounded up. Check actual sheet sizes, edge trim and grain direction with your supplier and carpenter.</span></footer>
+</div>
+<script>
+if(location.protocol==="file:"){const b=document.getElementById("dlbar");if(b)b.hidden=true;}
+const $=id=>document.getElementById(id);
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const NS="http://www.w3.org/2000/svg";
+function el(tag,attrs,parent,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;parent&&parent.appendChild(e);return e}
+const fmt=(v,d=2)=>Number.isFinite(v)?v.toFixed(d):"–";
+
+window.addEventListener("resize",()=>render());
+const num=(id,min,max,def)=>{const v=parseFloat($(id).value);return Number.isFinite(v)?Math.min(max,Math.max(min,v)):def};
+const COL=["#E8B567","#8CC7E8","#A9D88B","#E59BB4","#C3B0EA","#E7DD72"],KEYS="ABCDEF",NAMES=["Side","Top / base","Shelf","Partition","Part E","Part F"];
+$("SH").addEventListener("input",()=>{const v=$("SH").value;if(v!=="c"){const [a,b]=v.split(",");$("SL").value=a;$("SW").value=b}render()});
+function pack(items,SL,SW,kf,rot,fit,split){
+  const sheets=[];
+  for(const it of items){
+    let best=null;
+    const tryIn=(sh,si)=>{for(let fi=0;fi<sh.free.length;fi++){const f=sh.free[fi];
+      for(const turned of (rot?[false,true]:[false])){const l=(turned?it.w:it.l)+kf,w=(turned?it.l:it.w)+kf;
+        if(l<=f.l+1e-9&&w<=f.w+1e-9){const sc=fit===0?Math.min(f.l-l,f.w-w):fit===1?f.l*f.w-l*w:f.x*1e5+f.y;
+          const key=si*1e12+sc;if(!best||key<best.key)best={key,sh,fi,l,w,turned}}}}};
+    sheets.forEach(tryIn);
+    if(!best){const sh={free:[{x:0,y:0,l:SL+kf,w:SW+kf}],parts:[]};tryIn(sh,sheets.length);if(!best)continue;sheets.push(sh)}
+    const {sh,fi,l,w,turned}=best,f=sh.free.splice(fi,1)[0];
+    sh.parts.push({x:f.x,y:f.y,l:l-kf,w:w-kf,k:it.k,turned});
+    const rl=f.l-l,rw=f.w-w,alongL=split===0?rl<rw:split===1?rl>=rw:false;
+    // alongL: the cut runs along the sheet length first
+    const R=alongL?{x:f.x+l,y:f.y,l:rl,w:w}:{x:f.x+l,y:f.y,l:rl,w:f.w};
+    const B=alongL?{x:f.x,y:f.y+w,l:f.l,w:rw}:{x:f.x,y:f.y+w,l:l,w:rw};
+    if(R.l>kf&&R.w>kf)sh.free.push(R);if(B.l>kf&&B.w>kf)sh.free.push(B);
+  }
+  return sheets;
+}
+function solve(items,SL,SW,kf,rot){
+  let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+  const orders=[(a,b)=>b.l*b.w-a.l*a.w,(a,b)=>Math.max(b.l,b.w)-Math.max(a.l,a.w)||b.l*b.w-a.l*a.w,(a,b)=>b.l-a.l||b.w-a.w,(a,b)=>b.w-a.w||b.l-a.l,(a,b)=>(b.l+b.w)-(a.l+a.w)];
+  let best=null,bs=Infinity;
+  const consider=list=>{for(let fit=0;fit<3;fit++)for(let sp=0;sp<3;sp++){const s=pack(list,SL,SW,kf,rot,fit,sp);
+    const last=s.length?s[s.length-1].parts.reduce((a,p)=>a+p.l*p.w,0)/(SL*SW):0;const sc=s.length+last*0.5;if(sc<bs){bs=sc;best=s}}};
+  for(const o of orders)consider([...items].sort(o));
+  const base=[...items].sort(orders[1]),n=items.length>80?15:60;
+  for(let t=0;t<n&&base.length>1;t++){const l=[...base];for(let i=0;i<1+t%5;i++){const a=Math.floor(rnd()*l.length),b=Math.floor(rnd()*l.length);[l[a],l[b]]=[l[b],l[a]]}consider(l)}
+  return best||[];
+}
+function calc(){
+  const SL=num("SL",300,6000,2440),SW=num("SW",300,3000,1220),kf=num("KF",0,12,3),tr=num("TR",0,50,0),rot=$("GR").value!=="lock";
+  const uL=SL-2*tr,uW=SW-2*tr,types=[],items=[],big=[];
+  [...KEYS].forEach((K,k)=>{const l=Math.round(num("L"+K,0,6000,0)),w=Math.round(num("W"+K,0,6000,0)),q=Math.round(num("Q"+K,0,60,0));
+    if(l<20||w<20||q<1)return;const fits=(l<=uL&&w<=uW)||(rot&&w<=uL&&l<=uW);types.push({k,l,w,q,fits});
+    if(!fits){big.push(K);return}for(let i=0;i<q;i++)items.push({k,l,w})});
+  const sheets=solve(items,uL,uW,kf,rot);
+  const area=items.reduce((s,i)=>s+i.l*i.w,0),byArea=Math.ceil(area/(SL*SW)-1e-9),n=sheets.length;
+  return {SL,SW,kf,tr,rot,types,items,big,sheets,area,byArea,n,used:n?area/(n*SL*SW)*100:0};
+}
+function render(){
+  const r=calc(),ink=css("--ink"),ink2=css("--ink-2"),M="IBM Plex Mono, monospace";
+  const placed=r.sheets.reduce((s,h)=>s+h.parts.length,0),want=r.types.reduce((s,t)=>s+t.q,0);
+  $("oS").textContent=r.n;$("oA").textContent=r.byArea;$("oU").textContent=Math.round(r.used)+" %";
+  $("oP").textContent=placed+" / "+want;$("oP").className=placed<want?"bad":"";
+  const s=$("sv");s.innerHTML="";
+  const one=window.innerWidth<500,show=Math.min(r.n,12),cols=one?1:2,vw=one?340:600,cw=one?330:290,k=Math.min(cw/r.SL,200/r.SW),rowH=r.SW*k+30,rowsN=Math.max(1,Math.ceil(show/cols));
+  const H=rowsN*rowH+6;s.setAttribute("viewBox",`0 0 ${vw} ${H}`);
+  for(let i=0;i<show;i++){const ox=5+(i%cols)*300,oy=Math.floor(i/cols)*rowH+22,sh=r.sheets[i];
+    el("text",{x:ox,y:oy-6,fill:ink,"font-size":14,"font-family":M},s,`Sheet ${i+1} · ${Math.round(sh.parts.reduce((a,p)=>a+p.l*p.w,0)/(r.SL*r.SW)*100)} %`);
+    el("rect",{x:ox,y:oy,width:r.SL*k,height:r.SW*k,fill:"#6B7580","fill-opacity":.28,stroke:ink,"stroke-width":1.5},s);
+    for(const p of sh.parts){const x=ox+(r.tr+p.x)*k,y=oy+(r.tr+p.y)*k,w=p.l*k,h=p.w*k;
+      el("rect",{x,y,width:Math.max(.5,w),height:Math.max(.5,h),fill:COL[p.k],stroke:"#222","stroke-width":.8},s);
+      if(w>16&&h>14)el("text",{x:x+w/2,y:y+h/2+(h>34&&w>66?-3:5),"text-anchor":"middle",fill:"#111","font-size":14,"font-weight":600,"font-family":M},s,KEYS[p.k]);
+      if(h>34&&w>66)el("text",{x:x+w/2,y:y+h/2+13,"text-anchor":"middle",fill:"#111","font-size":11,"font-family":M},s,`${Math.round(p.turned?p.w:p.l)}×${Math.round(p.turned?p.l:p.w)}`)}}
+  if(!r.n)el("text",{x:vw/2,y:30,"text-anchor":"middle",fill:ink2,"font-size":14,"font-family":M},s,"Enter a part with length, width and quantity");
+  $("vL").textContent=r.n>show?`first ${show} of ${r.n} sheets`:`grey = left over`;
+  $("tb").innerHTML=r.types.map(t=>{const on=r.sheets.map((h,i)=>h.parts.some(p=>p.k===t.k)?i+1:0).filter(Boolean);
+    return `<tr><td>${KEYS[t.k]} · ${NAMES[t.k]}</td><td>${t.l} × ${t.w}</td><td>${t.q}</td><td>${fmt(t.l*t.w*t.q/1e6,2)}</td><td class="${t.fits?'':'bad'}">${t.fits?on.join(", "):"too big"}</td></tr>`}).join("")||'<tr><td colspan="5">No parts yet</td></tr>';
+  $("dtL").textContent=r.big.length?`${r.big.join(", ")} will not fit on the sheet`:`${fmt(r.area/1e6,2)} m² of parts`;
+  $("t2").innerHTML=r.sheets.map((h,i)=>{const a=h.parts.reduce((s,p)=>s+p.l*p.w,0);return `<tr><td>${i+1}</td><td>${h.parts.map(p=>KEYS[p.k]).sort().join(" ")}</td><td>${Math.round(a/(r.SL*r.SW)*100)}</td><td>${fmt((r.SL*r.SW-a)/1e6,2)}</td></tr>`}).join("")||'<tr><td colspan="4">–</td></tr>';
+}
+
+document.querySelectorAll("input,select").forEach(i=>i.addEventListener("input",render));
+window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change",render);
+new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+render();
+</script>
+</body>
+</html>

@@ -3362,5 +3362,699 @@
   "end": {
    "cap": "Bond it <em>the right way</em>"
   }
+ },
+ "glass-weight": {
+  "no": "T-58",
+  "name": "Glass Weight",
+  "vo": [
+   "A big double glazed window? Most sites just send two people to carry it.",
+   "It weighs a hundred and eight kilos. That's five people, not two.",
+   "Make the pane wider, and the crew grows.",
+   "It's free, and the link's in my bio."
+  ],
+  "wrong": {
+   "label": "✕ The usual way",
+   "cap": "Two people <em>can carry it?</em>",
+   "html": "<svg viewBox='0 0 920 900' xmlns='http://www.w3.org/2000/svg' font-family='IBM Plex Mono, monospace'><text x='460' y='80' fill='#E4ECF2' font-size='42' text-anchor='middle'>2.4 × 1.5 m double glazed</text><text x='460' y='170' fill='#FF6B5C' font-size='72' text-anchor='middle'>= 2 people</text><text x='460' y='240' fill='#9DB0C0' font-size='32' text-anchor='middle'>\"they'll manage\"</text><rect x='160' y='330' width='600' height='330' fill='#5FB3D9' fill-opacity='.3' stroke='#5FB3D9' stroke-width='6'/><line x1='250' y1='600' x2='420' y2='400' stroke='#FFFFFF' stroke-opacity='.5' stroke-width='6'/><text x='460' y='510' fill='#E4ECF2' font-size='48' text-anchor='middle'>? kg</text><circle cx='330' cy='670' r='22' fill='#9DB0C0'/><rect x='308' y='700' width='44' height='90' rx='14' fill='#9DB0C0'/><rect x='310' y='794' width='17' height='70' fill='#9DB0C0'/><rect x='333' y='794' width='17' height='70' fill='#9DB0C0'/><circle cx='590' cy='670' r='22' fill='#9DB0C0'/><rect x='568' y='700' width='44' height='90' rx='14' fill='#9DB0C0'/><rect x='570' y='794' width='17' height='70' fill='#9DB0C0'/><rect x='593' y='794' width='17' height='70' fill='#9DB0C0'/></svg>",
+   "stamp": "right:40px;top:800px"
+  },
+  "appcss": ".dl{display:none!important}.tb{display:none}.inputs .note,.inputs > label,.inputs div.row:not(:nth-of-type(1)){display:none!important}.inputs{padding:10px 16px!important}.views .view:not(.full),.data,.foot{display:none!important}",
+  "init": [
+   [
+    "setv",
+    "W",
+    2400
+   ],
+   [
+    "setv",
+    "H",
+    1500
+   ]
+  ],
+  "right": [
+   {
+    "cap": "108 kg: <i>5 people</i>",
+    "actions": [
+     {
+      "at": -0.3,
+      "dur": 0,
+      "scroll": 0
+     }
+    ]
+   },
+   {
+    "cap": "Wider pane, <i>bigger crew</i>",
+    "actions": [
+     {
+      "at": 0,
+      "dur": 2.1,
+      "slide": "W",
+      "from": 2400,
+      "to": 3000,
+      "round": 50
+     }
+    ]
+   }
+  ],
+  "cmp": {
+   "guess": "2 people",
+   "real": "#oP",
+   "gl": "Usual crew",
+   "rl": "Crew now"
+  },
+  "end": {
+   "cap": "Know the weight <em>before the lift</em>"
+  }
+ },
+ "polygon-setout": {
+  "no": "T-59",
+  "name": "Polygon Setout",
+  "vo": [
+   "Setting out an octagon? Most people peg the radius the same as the side.",
+   "For three metre sides, the real radius is three point nine two.",
+   "Add more sides, and the radius grows.",
+   "It's free, and the link's in my bio."
+  ],
+  "wrong": {
+   "label": "✕ The usual way",
+   "cap": "Radius = <em>side length?</em>",
+   "html": "<svg viewBox='0 0 920 900' xmlns='http://www.w3.org/2000/svg' font-family='IBM Plex Mono, monospace'><text x='460' y='80' fill='#E4ECF2' font-size='44' text-anchor='middle'>octagon, 3 m sides</text><text x='460' y='170' fill='#FF6B5C' font-size='72' text-anchor='middle'>radius = 3 m?</text><text x='460' y='240' fill='#9DB0C0' font-size='32' text-anchor='middle'>peg out from the centre</text><polygon points='517.4,481.4 598.6,562.6 598.6,677.4 517.4,758.6 402.6,758.6 321.4,677.4 321.4,562.6 402.6,481.4' fill='#F2A93B' fill-opacity='.18' stroke='#E4ECF2' stroke-width='5'/><circle cx='460' cy='620' r='114.8' fill='none' stroke='#FF6B5C' stroke-width='4' stroke-dasharray='14 10'/><line x1='460' y1='620' x2='574.8' y2='620' stroke='#FF6B5C' stroke-width='6'/><circle cx='460' cy='620' r='8' fill='#FF6B5C'/></svg>",
+   "stamp": "right:40px;top:800px"
+  },
+  "appcss": ".dl{display:none!important}.tb{display:none}.inputs .note,.inputs > label,.inputs div.row:not(:nth-of-type(1)){display:none!important}.inputs{padding:10px 16px!important}.views .view:not(.full),.data,.foot{display:none!important}",
+  "init": [
+   [
+    "setv",
+    "N",
+    8
+   ],
+   [
+    "setv",
+    "V",
+    3
+   ]
+  ],
+  "right": [
+   {
+    "cap": "True radius <i>3.92 m</i>",
+    "actions": [
+     {
+      "at": -0.3,
+      "dur": 0,
+      "scroll": 0
+     }
+    ]
+   },
+   {
+    "cap": "More sides, <i>radius follows</i>",
+    "actions": [
+     {
+      "at": 0,
+      "dur": 2.1,
+      "slide": "N",
+      "from": 8,
+      "to": 12,
+      "round": 1
+     }
+    ]
+   }
+  ],
+  "cmp": {
+   "guess": "3.000 m",
+   "real": "#oR",
+   "gl": "Radius = side",
+   "rl": "Radius now"
+  },
+  "end": {
+   "cap": "Every corner <em>in the right place</em>"
+  }
+ },
+ "footing-volume": {
+  "no": "T-60",
+  "name": "Footing Volume",
+  "vo": [
+   "Sloped footing? Most estimates just average the top and bottom areas.",
+   "That says zero point nine six. The exact volume is zero point seven nine.",
+   "Enter how many footings, and it totals the cement.",
+   "It's free, and the link's in my bio."
+  ],
+  "wrong": {
+   "label": "✕ The usual way",
+   "cap": "Average <em>the two ends?</em>",
+   "html": "<svg viewBox='0 0 920 900' xmlns='http://www.w3.org/2000/svg' font-family='IBM Plex Mono, monospace'><text x='460' y='80' fill='#E4ECF2' font-size='44' text-anchor='middle'>(A1 + A2) ÷ 2 × h</text><text x='460' y='170' fill='#FF6B5C' font-size='72' text-anchor='middle'>= 0.956 m³</text><text x='460' y='240' fill='#9DB0C0' font-size='32' text-anchor='middle'>2 × 2 m base, 0.5 × 0.5 m top</text><polygon points='160,760 760,760 760,680 560,520 360,520 160,680' fill='#9AA5AE' fill-opacity='.4' stroke='#E4ECF2' stroke-width='5'/><line x1='160' y1='680' x2='760' y2='680' stroke='#9DB0C0' stroke-width='3' stroke-dasharray='10 8'/><rect x='410' y='380' width='100' height='140' fill='#5FB3D9' fill-opacity='.35' stroke='#5FB3D9' stroke-width='4'/></svg>",
+   "stamp": "right:40px;top:800px"
+  },
+  "appcss": ".dl{display:none!important}.tb{display:none}.inputs .note,.inputs > label,.inputs div.row:not(:nth-of-type(4)){display:none!important}.inputs{padding:10px 16px!important}.views .view:not(.full),.data,.foot{display:none!important}",
+  "init": [
+   [
+    "setv",
+    "N",
+    12
+   ]
+  ],
+  "right": [
+   {
+    "cap": "Exact <i>0.787 m³</i>",
+    "actions": [
+     {
+      "at": -0.3,
+      "dur": 0,
+      "scroll": 0
+     }
+    ]
+   },
+   {
+    "cap": "More footings, <i>more cement</i>",
+    "actions": [
+     {
+      "at": 0,
+      "dur": 2.1,
+      "slide": "N",
+      "from": 12,
+      "to": 40,
+      "round": 1
+     }
+    ]
+   }
+  ],
+  "cmp": {
+   "guess": "0.956 m³",
+   "real": "#oS",
+   "gl": "Average of ends",
+   "rl": "Exact sloped part"
+  },
+  "end": {
+   "cap": "The exact volume <em>every time</em>"
+  }
+ },
+ "wardrobe-layout": {
+  "no": "T-61",
+  "name": "Wardrobe Plan",
+  "vo": [
+   "A two point four metre wardrobe? Most people assume that much hanging.",
+   "But the long hang gets just seventeen sixty-four millimetres. A long coat needs eighteen eighty.",
+   "Shrink the loft, and watch it pass.",
+   "It's free, and the link's in my bio."
+  ],
+  "wrong": {
+   "label": "✕ The usual way",
+   "cap": "2.4 m wardrobe <em>= 2.4 m hang?</em>",
+   "html": "<svg viewBox='0 0 920 900' xmlns='http://www.w3.org/2000/svg' font-family='IBM Plex Mono, monospace'><text x='460' y='80' fill='#E4ECF2' font-size='44' text-anchor='middle'>2400 mm wardrobe</text><text x='460' y='170' fill='#FF6B5C' font-size='60' text-anchor='middle'>= 2400 mm of hanging</text><text x='460' y='240' fill='#9DB0C0' font-size='32' text-anchor='middle'>plinth, loft, shelves ignored</text><rect x='260' y='400' width='400' height='360' fill='none' stroke='#E4ECF2' stroke-width='5'/><rect x='260' y='400' width='400' height='70' fill='#9DB0C0' fill-opacity='.25'/><text x='460' y='445' fill='#9DB0C0' font-size='30' text-anchor='middle'>loft</text><rect x='260' y='740' width='400' height='20' fill='#9DB0C0' fill-opacity='.5'/><line x1='230' y1='400' x2='230' y2='760' stroke='#FF6B5C' stroke-width='4'/><text x='215' y='590' fill='#FF6B5C' font-size='34' text-anchor='end'>2400</text></svg>",
+   "stamp": "right:40px;top:800px"
+  },
+  "appcss": ".inputs label:not([for=LF]){display:none!important}.inputs .note,.dl,.tb,.data,.foot,.views .view.full+.view.full{display:none!important}.main{grid-template-columns:1fr!important}.inputs{padding:10px 16px!important}",
+  "init": [],
+  "right": [
+   {
+    "cap": "Real hang space <i>1764 mm</i>",
+    "actions": [
+     {
+      "at": -0.3,
+      "dur": 0,
+      "scroll": 0
+     }
+    ]
+   },
+   {
+    "cap": "Smaller loft, <i>long hang fits</i>",
+    "actions": [
+     {
+      "at": 0,
+      "dur": 2.1,
+      "slide": "LF",
+      "from": 450,
+      "to": 300,
+      "round": 10
+     }
+    ]
+   }
+  ],
+  "cmp": {
+   "guess": "2400 mm",
+   "real": "#oG",
+   "gl": "Usual idea",
+   "rl": "Hang space now"
+  },
+  "end": {
+   "cap": "Check the <em>hanging space</em>"
+  }
+ },
+ "courtyard-sun": {
+  "no": "T-62",
+  "name": "Courtyard Sun",
+  "vo": [
+   "An open courtyard? Most people assume the sun floods the whole floor.",
+   "In a Delhi December at noon, with six metre walls, only four percent of the floor sees the sun.",
+   "Lower the walls, and watch the sun come in.",
+   "It's free, and the link's in my bio."
+  ],
+  "wrong": {
+   "label": "✕ The usual way",
+   "cap": "Open to sky <em>= full sun?</em>",
+   "html": "<svg viewBox='0 0 920 900' xmlns='http://www.w3.org/2000/svg' font-family='IBM Plex Mono, monospace'><text x='460' y='80' fill='#E4ECF2' font-size='44' text-anchor='middle'>courtyard open to the sky</text><text x='460' y='170' fill='#FF6B5C' font-size='56' text-anchor='middle'>= sun on the whole floor</text><text x='460' y='240' fill='#9DB0C0' font-size='32' text-anchor='middle'>wall shadow not counted</text><rect x='260' y='420' width='400' height='340' fill='#F2B138' fill-opacity='.9' stroke='none'/><rect x='250' y='410' width='420' height='360' fill='none' stroke='#E4ECF2' stroke-width='14'/><text x='460' y='610' fill='#0E1A26' font-size='46' text-anchor='middle'>full sun?</text></svg>",
+   "stamp": "right:40px;top:800px"
+  },
+  "appcss": ".inputs label:not([for=HT]){display:none!important}.inputs .note,.dl,.tb,.data,.foot,.views .view.full+.view.full{display:none!important}.main{grid-template-columns:1fr!important}.inputs{padding:10px 16px!important}",
+  "init": [],
+  "right": [
+   {
+    "cap": "Real sun <i>4% of floor</i>",
+    "actions": [
+     {
+      "at": -0.3,
+      "dur": 0,
+      "scroll": 0
+     }
+    ]
+   },
+   {
+    "cap": "Lower walls, <i>more sun</i>",
+    "actions": [
+     {
+      "at": 0,
+      "dur": 2.1,
+      "slide": "HT",
+      "from": 6000,
+      "to": 3000,
+      "round": 10
+     }
+    ]
+   }
+  ],
+  "cmp": {
+   "guess": "100% sun",
+   "real": "#oS",
+   "gl": "Usual idea",
+   "rl": "Floor in sun now"
+  },
+  "end": {
+   "cap": "Size the <em>courtyard to the sun</em>"
+  }
+ },
+ "mezzanine-headroom": {
+  "no": "T-63",
+  "name": "Mezzanine",
+  "vo": [
+   "Mezzanine at half the room height? In a four point eight metre room, that's two point four.",
+   "But the slab and ducts leave two thousand one hundred below. Twenty-five hundred works.",
+   "Raise the floor, and the headroom grows.",
+   "It's free, and the link's in my bio."
+  ],
+  "wrong": {
+   "label": "✕ The usual way",
+   "cap": "Split the height <em>in half?</em>",
+   "html": "<svg viewBox='0 0 920 900' xmlns='http://www.w3.org/2000/svg' font-family='IBM Plex Mono, monospace'><text x='460' y='80' fill='#E4ECF2' font-size='44' text-anchor='middle'>4800 mm double height</text><text x='460' y='170' fill='#FF6B5C' font-size='60' text-anchor='middle'>floor at 2400 mm</text><text x='460' y='240' fill='#9DB0C0' font-size='32' text-anchor='middle'>leaves 2100 mm below</text><rect x='260' y='400' width='400' height='360' fill='none' stroke='#E4ECF2' stroke-width='5'/><rect x='260' y='570' width='200' height='30' fill='#9DB0C0'/><line x1='230' y1='400' x2='230' y2='760' stroke='#9DB0C0' stroke-width='3'/><text x='215' y='590' fill='#9DB0C0' font-size='34' text-anchor='end'>half</text></svg>",
+   "stamp": "right:40px;top:800px"
+  },
+  "appcss": ".inputs label:not([for=LV]){display:none!important}.inputs .note,.dl,.tb,.data,.foot,.views .view.full+.view.full{display:none!important}.main{grid-template-columns:1fr!important}.inputs{padding:10px 16px!important}",
+  "init": [
+   [
+    "setv",
+    "LV",
+    2400
+   ]
+  ],
+  "right": [
+   {
+    "cap": "Level that works <i>2500–2600</i>",
+    "actions": [
+     {
+      "at": -0.3,
+      "dur": 0,
+      "scroll": 0
+     }
+    ]
+   },
+   {
+    "cap": "Raise it, <i>headroom grows</i>",
+    "actions": [
+     {
+      "at": 0,
+      "dur": 2.1,
+      "slide": "LV",
+      "from": 2400,
+      "to": 2550,
+      "round": 10
+     }
+    ]
+   }
+  ],
+  "cmp": {
+   "guess": "2100 mm",
+   "real": "#oB",
+   "gl": "At half height",
+   "rl": "Headroom now"
+  },
+  "end": {
+   "cap": "Check <em>both headrooms</em>"
+  }
+ },
+ "truss-lengths": {
+  "no": "T-64",
+  "name": "Truss Lengths",
+  "vo": [
+   "Rafter length? Half the span, right?",
+   "That says four metres. At twenty-five degrees, it's really four point four one.",
+   "Steepen the pitch, and every member updates.",
+   "It's free, and the link's in my bio."
+  ],
+  "wrong": {
+   "label": "✕ The usual way",
+   "cap": "Rafter = <em>half the span?</em>",
+   "html": "<svg viewBox='0 0 920 900' xmlns='http://www.w3.org/2000/svg' font-family='IBM Plex Mono, monospace'><text x='460' y='80' fill='#E4ECF2' font-size='44' text-anchor='middle'>Rafter = half the span</text><text x='460' y='170' fill='#FF6B5C' font-size='72' text-anchor='middle'>= 4.00 m</text><text x='460' y='240' fill='#9DB0C0' font-size='32' text-anchor='middle'>that is the plan length, not the slope</text><polygon points='140,740 740,740 740,460' fill='none' stroke='#E4ECF2' stroke-width='6'/><line x1='140' y1='740' x2='740' y2='740' stroke='#FF6B5C' stroke-width='6' stroke-dasharray='14 10'/><text x='300' y='800' fill='#FF6B5C' font-size='34'>4.00 m</text><text x='440' y='560' fill='#9DB0C0' font-size='30'>rafter?</text></svg>",
+   "stamp": "right:40px;top:800px"
+  },
+  "appcss": ".inputs label:not([for=PT]){display:none!important}.inputs .note,.dl,.tb,.data,.foot,.views .view.full+.view.full{display:none!important}.main{grid-template-columns:1fr!important}.inputs{padding:10px 16px!important}",
+  "init": [
+   [
+    "setv",
+    "PT",
+    25
+   ]
+  ],
+  "right": [
+   {
+    "cap": "True rafter <i>4.41 m</i>",
+    "actions": [
+     {
+      "at": -0.3,
+      "dur": 0,
+      "scroll": 0
+     }
+    ]
+   },
+   {
+    "cap": "Steepen it, <i>lengths follow</i>",
+    "actions": [
+     {
+      "at": 0,
+      "dur": 2.1,
+      "slide": "PT",
+      "from": 25,
+      "to": 40,
+      "round": 1
+     }
+    ]
+   }
+  ],
+  "cmp": {
+   "guess": "4.00 m",
+   "real": "#oR",
+   "gl": "Half the span",
+   "rl": "Rafter now"
+  },
+  "end": {
+   "cap": "True lengths <em>every time</em>"
+  }
+ },
+ "combined-footing": {
+  "no": "T-65",
+  "name": "Footing Size",
+  "vo": [
+   "Centre it between the columns?",
+   "Unequal loads put two hundred sixteen on one end. Placed right: an even one forty-eight.",
+   "Change a column load, and the footing resizes.",
+   "It's free, and the link's in my bio."
+  ],
+  "wrong": {
+   "label": "✕ The usual way",
+   "cap": "Centre it <em>on the columns?</em>",
+   "html": "<svg viewBox='0 0 920 900' xmlns='http://www.w3.org/2000/svg' font-family='IBM Plex Mono, monospace'><text x='460' y='80' fill='#E4ECF2' font-size='44' text-anchor='middle'>Footing centred on the columns</text><text x='460' y='170' fill='#FF6B5C' font-size='72' text-anchor='middle'>peak 216 kN/m²</text><text x='460' y='240' fill='#9DB0C0' font-size='32' text-anchor='middle'>but the safe bearing is only 150</text><rect x='140' y='560' width='640' height='36' fill='#5A6672' stroke='#E4ECF2' stroke-width='3'/><rect x='260' y='460' width='60' height='100' fill='#E4ECF2'/><rect x='600' y='460' width='60' height='100' fill='#E4ECF2'/><polygon points='140,596 140,640 780,740 780,596' fill='rgba(255,107,92,.25)' stroke='#FF6B5C' stroke-width='5' stroke-dasharray='14 10'/></svg>",
+   "stamp": "right:40px;top:800px"
+  },
+  "appcss": ".inputs label:not([for=P2]){display:none!important}.inputs .note,.dl,.tb,.data,.foot{display:none!important}.main{grid-template-columns:1fr!important}.inputs{padding:10px 16px!important}.views .view:first-child{display:none!important}",
+  "init": [
+   [
+    "setv",
+    "P2",
+    900
+   ]
+  ],
+  "right": [
+   {
+    "cap": "Even pressure <i>148 kN/m²</i>",
+    "actions": [
+     {
+      "at": -0.3,
+      "dur": 0,
+      "scroll": 0
+     }
+    ]
+   },
+   {
+    "cap": "More load, <i>footing grows</i>",
+    "actions": [
+     {
+      "at": 0,
+      "dur": 2.1,
+      "slide": "P2",
+      "from": 900,
+      "to": 1200,
+      "round": 10
+     }
+    ]
+   }
+  ],
+  "cmp": {
+   "guess": "216 kN/m²",
+   "real": "#oQ",
+   "gl": "Centred, at 900 kN",
+   "rl": "Peak, placed right"
+  },
+  "end": {
+   "cap": "Even pressure <em>every time</em>"
+  }
+ },
+ "ellipse-setout": {
+  "no": "T-66",
+  "name": "Ellipse",
+  "vo": [
+   "Oval perimeter? Pi times a plus b.",
+   "That's seventeen point two eight. The true perimeter is eighteen point one eight.",
+   "Slide the pencil, and the string stays taut.",
+   "It's free, and the link's in my bio."
+  ],
+  "wrong": {
+   "label": "✕ The usual way",
+   "cap": "Pi × <em>(a + b)?</em>",
+   "html": "<svg viewBox='0 0 920 900' xmlns='http://www.w3.org/2000/svg' font-family='IBM Plex Mono, monospace'><text x='460' y='80' fill='#E4ECF2' font-size='44' text-anchor='middle'>Perimeter = π (a + b)</text><text x='460' y='170' fill='#FF6B5C' font-size='72' text-anchor='middle'>= 17.28 m</text><text x='460' y='240' fill='#9DB0C0' font-size='32' text-anchor='middle'>for an 8 × 3 m oval</text><ellipse cx='460' cy='560' rx='330' ry='124' fill='none' stroke='#E4ECF2' stroke-width='6'/><line x1='110' y1='560' x2='810' y2='560' stroke='#9DB0C0' stroke-width='2' stroke-dasharray='12 8'/></svg>",
+   "stamp": "right:40px;top:800px"
+  },
+  "appcss": ".inputs label:not([for=PA]){display:none!important}.inputs .note,.dl,.tb,.data,.foot,.views .view.full+.view.full{display:none!important}.main{grid-template-columns:1fr!important}.inputs{padding:10px 16px!important}",
+  "init": [
+   [
+    "setv",
+    "PA",
+    0
+   ]
+  ],
+  "right": [
+   {
+    "cap": "True perimeter <i>18.18 m</i>",
+    "actions": [
+     {
+      "at": -0.3,
+      "dur": 0,
+      "scroll": 0
+     }
+    ]
+   },
+   {
+    "cap": "Slide the pencil, <i>string stays taut</i>",
+    "actions": [
+     {
+      "at": 0,
+      "dur": 2.1,
+      "slide": "PA",
+      "from": 0,
+      "to": 150,
+      "round": 1
+     }
+    ]
+   }
+  ],
+  "cmp": {
+   "guess": "17.28 m",
+   "real": "#oP",
+   "gl": "π (a + b)",
+   "rl": "True perimeter"
+  },
+  "end": {
+   "cap": "The true oval <em>every time</em>"
+  }
+ },
+ "beam-diagrams": {
+  "no": "T-67",
+  "name": "Beam Diagrams",
+  "vo": [
+   "Adding both textbook formulas to get the maximum moment?",
+   "With this load off centre, it's seventy point three, not ninety.",
+   "Slide the load, and watch the diagrams.",
+   "It's free, and the link's in my bio."
+  ],
+  "wrong": {
+   "label": "✕ The usual way",
+   "cap": "wL²/8 <em>+ PL/4?</em>",
+   "html": "<svg viewBox='0 0 920 900' xmlns='http://www.w3.org/2000/svg' font-family='IBM Plex Mono, monospace'><text x='460' y='80' fill='#E4ECF2' font-size='42' text-anchor='middle'>Load off centre, but...</text><text x='460' y='180' fill='#FF6B5C' font-size='72' text-anchor='middle'>45 + 45 = 90</text><text x='460' y='250' fill='#9DB0C0' font-size='32' text-anchor='middle'>wL²/8 + PL/4, in kNm</text><line x1='120' y1='520' x2='800' y2='520' stroke='#E4ECF2' stroke-width='14'/><path d='M120 530l-30 50h60z M800 530l-30 50h60z' fill='none' stroke='#E4ECF2' stroke-width='5'/><rect x='120' y='460' width='680' height='50' fill='#6FB0F0' fill-opacity='.25' stroke='#6FB0F0' stroke-width='3'/><path d='M290 360V505M272 480L290 508L308 480' stroke='#FF6B5C' stroke-width='9' fill='none'/><text x='320' y='390' fill='#FF6B5C' font-size='34'>30 kN at 1.5 m</text><text x='460' y='305' fill='#9DB0C0' font-size='32' text-anchor='middle'>w = 10 kN/m, span 6 m</text></svg>",
+   "stamp": "right:40px;top:760px"
+  },
+  "appcss": ".dl,.tb,.data,.foot,.inputs .note{display:none!important}.main{grid-template-columns:1fr!important}.inputs{padding:10px 16px!important}.readout{grid-template-columns:repeat(4,1fr)!important}.readout div{padding:8px 8px!important}.readout b{font-size:9px!important;letter-spacing:.06em!important}.readout span{font-size:18px!important}.inputs>label,.inputs>div.row:nth-of-type(1),.inputs>div.row:nth-of-type(3),label[for=P1]{display:none!important}",
+  "init": [
+   [
+    "setv",
+    "A1",
+    1.5
+   ]
+  ],
+  "right": [
+   {
+    "cap": "Real max: <i>70.3 kNm</i>",
+    "actions": [
+     {
+      "at": -0.3,
+      "dur": 0,
+      "scroll": 0
+     }
+    ]
+   },
+   {
+    "cap": "Move the load, <i>live diagrams</i>",
+    "actions": [
+     {
+      "at": 0,
+      "dur": 2.1,
+      "slide": "A1",
+      "from": 0.5,
+      "to": 2.5,
+      "round": 0.25
+     }
+    ]
+   }
+  ],
+  "cmp": {
+   "guess": "90 kNm",
+   "real": "#oM",
+   "gl": "wL²/8 + PL/4",
+   "rl": "Max now"
+  },
+  "end": {
+   "cap": "See where <em>it peaks</em>"
+  }
+ },
+ "plywood-cut": {
+  "no": "T-68",
+  "name": "Cut Layout",
+  "vo": [
+   "Ordering plywood by dividing the part area by the sheet area?",
+   "That says three sheets. Cut them for real, and you need four.",
+   "Change a quantity and watch.",
+   "It's free, and the link's in my bio."
+  ],
+  "wrong": {
+   "label": "✕ The usual way",
+   "cap": "Area ÷ sheet <em>= order?</em>",
+   "html": "<svg viewBox='0 0 920 900' xmlns='http://www.w3.org/2000/svg' font-family='IBM Plex Mono, monospace'><text x='460' y='80' fill='#E4ECF2' font-size='42' text-anchor='middle'>9 wardrobe parts, 7.55 m²</text><text x='460' y='180' fill='#FF6B5C' font-size='72' text-anchor='middle'>= 3 sheets</text><text x='460' y='250' fill='#9DB0C0' font-size='32' text-anchor='middle'>7.55 ÷ 2.98, rounded up</text><rect x='80' y='440' width='220' height='110' fill='#E8B567' stroke='#E4ECF2' stroke-width='4'/><text x='190' y='510' fill='#111' font-size='34' text-anchor='middle'>sheet 1</text><rect x='330' y='440' width='220' height='110' fill='#E8B567' stroke='#E4ECF2' stroke-width='4'/><text x='440' y='510' fill='#111' font-size='34' text-anchor='middle'>sheet 2</text><rect x='580' y='440' width='220' height='110' fill='#E8B567' stroke='#E4ECF2' stroke-width='4'/><text x='690' y='510' fill='#111' font-size='34' text-anchor='middle'>sheet 3</text></svg>",
+   "stamp": "right:40px;top:700px"
+  },
+  "appcss": ".dl,.tb,.data,.foot,.inputs .note{display:none!important}.main{grid-template-columns:1fr!important}.inputs{padding:10px 16px!important}.readout{grid-template-columns:repeat(4,1fr)!important}.readout div{padding:8px 8px!important}.readout b{font-size:9px!important;letter-spacing:.06em!important}.readout span{font-size:18px!important}.inputs>label,.inputs>div.row,.parts .prow:not(.head):not(:nth-child(4)){display:none!important}",
+  "init": [
+   [
+    "setv",
+    "QC",
+    4
+   ]
+  ],
+  "right": [
+   {
+    "cap": "The layout needs <i>4 sheets</i>",
+    "actions": [
+     {
+      "at": -0.3,
+      "dur": 0,
+      "scroll": 0
+     }
+    ]
+   },
+   {
+    "cap": "Change quantity, <i>re-laid</i>",
+    "actions": [
+     {
+      "at": 0,
+      "dur": 2.0,
+      "slide": "QC",
+      "from": 1,
+      "to": 4,
+      "round": 1
+     }
+    ]
+   }
+  ],
+  "cmp": {
+   "guess": "3",
+   "real": "#oS",
+   "gl": "By area",
+   "rl": "Layout now"
+  },
+  "end": {
+   "cap": "Order the <em>right count</em>"
+  }
+ },
+ "lrv-contrast": {
+  "no": "T-69",
+  "name": "LRV Contrast",
+  "vo": [
+   "Terracotta door on a green wall. Plenty of contrast, right?",
+   "Not in lightness. They're only four L R V points apart.",
+   "Lighten the door, and watch it appear.",
+   "It's free, and the link's in my bio."
+  ],
+  "wrong": {
+   "label": "✕ The usual way",
+   "cap": "Different colour <em>= contrast?</em>",
+   "html": "<svg viewBox='0 0 920 900' xmlns='http://www.w3.org/2000/svg' font-family='IBM Plex Mono, monospace'><text x='460' y='80' fill='#E4ECF2' font-size='42' text-anchor='middle'>Terracotta on sage green</text><text x='460' y='180' fill='#FF6B5C' font-size='72' text-anchor='middle'>Looks fine</text><text x='460' y='250' fill='#9DB0C0' font-size='32' text-anchor='middle'>two clearly different colours</text><rect x='170' y='330' width='580' height='500' fill='#8fa98f'/><rect x='170' y='760' width='580' height='70' fill='#b9b2a6'/><rect x='280' y='420' width='230' height='340' fill='#f4f2ec'/><rect x='300' y='440' width='190' height='320' fill='#c98a6b'/><rect x='436' y='600' width='44' height='14' fill='#9a9da0'/></svg>",
+   "stamp": "right:30px;top:900px"
+  },
+  "appcss": ".dl,.tb,.data,.foot,.inputs .note{display:none!important}.main{grid-template-columns:1fr!important}.inputs{padding:10px 16px!important}.readout{grid-template-columns:repeat(4,1fr)!important}.readout div{padding:8px 8px!important}.readout b{font-size:9px!important;letter-spacing:.06em!important}.readout span{font-size:18px!important}.inputs .srow,.inputs>div.row{display:none!important}",
+  "init": [
+   [
+    "setv",
+    "DS",
+    0
+   ]
+  ],
+  "right": [
+   {
+    "cap": "Only <em>4 LRV points</em>",
+    "actions": [
+     {
+      "at": -0.3,
+      "dur": 0,
+      "scroll": 0
+     }
+    ]
+   },
+   {
+    "cap": "Lighten it, <i>it appears</i>",
+    "actions": [
+     {
+      "at": 0,
+      "dur": 1.5,
+      "slide": "DS",
+      "from": 0,
+      "to": 70,
+      "round": 1
+     }
+    ]
+   }
+  ],
+  "cmp": {
+   "guess": "Fine",
+   "real": "#oX",
+   "gl": "By eye",
+   "rl": "Contrast now"
+  },
+  "end": {
+   "cap": "Check it <em>before painting</em>"
+  }
  }
 }

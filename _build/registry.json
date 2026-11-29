@@ -3,7 +3,7 @@
  "repo": "SimplyRendered/smart-tools",
  "raw_base": "https://raw.githubusercontent.com/SimplyRendered/smart-tools/main/",
  "metricool_brand_id": "7306873",
- "next_number": 58,
+ "next_number": 70,
  "tools": [
   {
    "no": "T-01",
@@ -403,6 +403,90 @@
    "name": "Brick Bond Planner",
    "post_date": "2027-01-15",
    "summary": "Every course of English, Flemish, stretcher or header bond set out with queen closers and bats, straight joints flagged in red and the bricks counted."
+  },
+  {
+   "no": "T-58",
+   "slug": "glass-weight",
+   "name": "Glass Pane Weight",
+   "post_date": "2027-01-18",
+   "summary": "Weight of single, laminated, double or triple glazed panes, kg per m², and the people or suction cups needed to lift each one safely."
+  },
+  {
+   "no": "T-59",
+   "slug": "polygon-setout",
+   "name": "Polygon Setting-out",
+   "post_date": "2027-01-20",
+   "summary": "Radius to every corner, across flats, beam mitre angle, area and corner coordinates from a centre peg for any regular polygon pavilion or gazebo."
+  },
+  {
+   "no": "T-60",
+   "slug": "footing-volume",
+   "name": "Sloped Footing Volume",
+   "post_date": "2027-01-22",
+   "summary": "Exact concrete volume of a sloped isolated footing by the prismoidal formula, the error of averaging the ends, and cement, sand and aggregate with the PCC bed."
+  },
+  {
+   "no": "T-61",
+   "slug": "wardrobe-layout",
+   "name": "Wardrobe Layout Planner",
+   "post_date": "2027-01-25",
+   "summary": "Long-hang, double-hang, shelf and drawer bays checked against the clear height and depth, with rail length and a live elevation and section."
+  },
+  {
+   "no": "T-62",
+   "slug": "courtyard-sun",
+   "name": "Courtyard Sun Penetration",
+   "post_date": "2027-01-27",
+   "summary": "How much of a courtyard floor the sun reaches for any city, date and hour, from the wall height and size, with a plan, section and monthly comparison."
+  },
+  {
+   "no": "T-63",
+   "slug": "mezzanine-headroom",
+   "name": "Mezzanine & Loft Headroom",
+   "post_date": "2027-01-29",
+   "summary": "Headroom below and above a mezzanine floor, the range of levels that passes your minimums and how much of the room it may cover, with people drawn to scale."
+  },
+  {
+   "no": "T-64",
+   "slug": "truss-lengths",
+   "name": "Roof Truss Lengths",
+   "post_date": "2027-02-01",
+   "summary": "True length and angle of every rafter, tie and web of a king post, W, Howe or Pratt truss, with a cutting schedule and the stock lengths to order."
+  },
+  {
+   "no": "T-65",
+   "slug": "combined-footing",
+   "name": "Combined Footing Sizing",
+   "post_date": "2027-02-03",
+   "summary": "Length, width, shear and bending moment of a two-column combined footing placed so the soil pressure stays even, compared with a footing centred on the columns."
+  },
+  {
+   "no": "T-66",
+   "slug": "ellipse-setout",
+   "name": "Ellipse Setting-out",
+   "post_date": "2027-02-05",
+   "summary": "Pin spacing, string length, trammel marks, ordinates from the centre and the true perimeter of an ellipse, with the four-arc oval gap shown on a live drawing."
+  },
+  {
+   "no": "T-67",
+   "slug": "beam-diagrams",
+   "name": "Beam Diagrams",
+   "post_date": "2027-02-08",
+   "summary": "Shear force and bending moment diagrams for simply supported, overhanging and cantilever beams, with reactions and where the maximum really is."
+  },
+  {
+   "no": "T-68",
+   "slug": "plywood-cut",
+   "name": "Plywood Cutting Layout",
+   "post_date": "2027-02-10",
+   "summary": "Parts laid out on 8 × 4 or any sheets with the saw kerf: the sheets you really need, every piece drawn and the left-over area."
+  },
+  {
+   "no": "T-69",
+   "slug": "lrv-contrast",
+   "name": "Colour Contrast (LRV)",
+   "post_date": "2027-02-12",
+   "summary": "Estimated LRV contrast between door, wall, floor, frame, handle and switch colours, with the room shown in greyscale."
   }
  ],
  "backlog": [
@@ -417,9 +501,10 @@
   "Window glare and sun-angle check for a facade (verify against standard)",
   "Septic tank & soak pit sizer (verify IS 2470 table)",
   "Lift (elevator) count and car size for a building",
-  "Wardrobe internal layout (hanging heights, shelves, drawers; editable typical sizes)",
-  "Glass pane weight and handling (density 2500 kg/m³, IGU build-ups)",
   "Valley and unequal-pitch hip roof (extension of T-55)",
-  "Ceiling fan count and sweep for a room (verify BEE/manufacturer guidance)"
+  "Ceiling fan count and sweep for a room (verify BEE/manufacturer guidance)",
+  "Mirror height and position for a full-length view (reflection geometry)",
+  "Movement joint and sealant width from thermal expansion (coefficients editable)",
+  "Section properties of built-up sections (I, Z, centroid) for students"
  ]
 }

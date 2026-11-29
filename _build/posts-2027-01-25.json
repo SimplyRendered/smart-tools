@@ -1,0 +1,206 @@
+[
+ {
+  "date": "2027-01-25",
+  "slug": "wardrobe-layout",
+  "no": "T-61",
+  "name": "Wardrobe Layout Planner",
+  "slides": [
+   {
+    "t": "hook",
+    "title": "Does a 2.4 m wardrobe really hang a long coat?",
+    "sub": "Free Wardrobe Layout Planner. Long and short hanging space, shelves and drawers, bay by bay.",
+    "img": "wardrobe-layout_views.png"
+   },
+   {
+    "t": "shot",
+    "kicker": "The tool",
+    "title": "Wardrobe Layout Planner, live",
+    "img": "wardrobe-layout_top.png"
+   },
+   {
+    "t": "list",
+    "kicker": "What it does",
+    "title": "What you get",
+    "items": [
+     "Long and double-hang spaces checked",
+     "Shelf and drawer bays laid out",
+     "Rail length and garment count",
+     "Depth and rod-span checks"
+    ]
+   },
+   {
+    "t": "shot",
+    "kicker": "Bay by bay",
+    "title": "Every bay checked against its need",
+    "img": "wardrobe-layout_data.png"
+   },
+   {
+    "t": "steps",
+    "kicker": "How to use",
+    "title": "Four steps",
+    "items": [
+     "Enter width, height and depth",
+     "Set the loft and plinth",
+     "Pick the bays you want",
+     "Read the checks"
+    ]
+   },
+   {
+    "t": "phone",
+    "kicker": "On site",
+    "title": "Works on your phone and offline.",
+    "img": "wardrobe-layout_phone.png"
+   },
+   {
+    "t": "cta"
+   }
+  ],
+  "caption": "Does a 2.4 m wardrobe really hang a long coat? 👗\nNew free tool: Wardrobe Layout Planner.\nEnter the size and your bays. It checks long and short hanging space, depth and rail length on a live elevation.\n✅ Long and short hang checked\n✅ Elevation and side section\n✅ Editable ergonomic sizes\n⬇️ Free download / use online:\nsimplyrendered.github.io/smart-tools/wardrobe-layout\n(tap the link in our bio → T-61)\nHow tall is your loft box? 👇\nSave this for your next interior layout.",
+  "hashtags": "#wardrobedesign #wardrobe #closetdesign #interiordesign #modularwardrobe #bedroomdesign #interiordetailing #carpentry #loftstorage #architecture #architect #architecturestudent #architecturetools #freetools #smarttoolseveryweek",
+  "alt": [
+   "Front elevation of a wardrobe with long hang, double hang and drawer bays",
+   "Full screenshot of the Wardrobe Layout Planner",
+   "Feature list",
+   "Table of every bay with space, need and result",
+   "Four steps to use the tool",
+   "Tool running on a phone",
+   "Follow @smart_tools_every_week, link in bio"
+  ]
+ },
+ {
+  "date": "2027-01-27",
+  "slug": "courtyard-sun",
+  "no": "T-62",
+  "name": "Courtyard Sun Penetration",
+  "slides": [
+   {
+    "t": "hook",
+    "title": "How much sun does your courtyard really get?",
+    "sub": "Free Courtyard Sun Penetration tool. Sunlit floor by hour and month, for any city.",
+    "img": "courtyard-sun_views.png"
+   },
+   {
+    "t": "shot",
+    "kicker": "The tool",
+    "title": "Courtyard Sun Penetration, live",
+    "img": "courtyard-sun_top.png"
+   },
+   {
+    "t": "list",
+    "kicker": "What it does",
+    "title": "What you get",
+    "items": [
+     "Sun altitude and bearing",
+     "Sunlit floor in plan and section",
+     "Hour by hour table",
+     "Month by month average"
+    ]
+   },
+   {
+    "t": "shot",
+    "kicker": "Hour by hour",
+    "title": "How much floor the sun reaches",
+    "img": "courtyard-sun_data.png"
+   },
+   {
+    "t": "steps",
+    "kicker": "How to use",
+    "title": "Four steps",
+    "items": [
+     "Pick the city and date",
+     "Enter courtyard size",
+     "Set the wall height",
+     "Slide the time of day"
+    ]
+   },
+   {
+    "t": "phone",
+    "kicker": "On site",
+    "title": "Works on your phone and offline.",
+    "img": "courtyard-sun_phone.png"
+   },
+   {
+    "t": "cta"
+   }
+  ],
+  "caption": "How much sun does your courtyard really get? ☀️\nNew free tool: Courtyard Sun Penetration.\nEnter the courtyard, wall height, city and date. It shows the sunlit floor hour by hour and month by month.\n✅ Plan and section with shadow\n✅ Any city, any date\n✅ Every month compared\n⬇️ Free download / use online:\nsimplyrendered.github.io/smart-tools/courtyard-sun\n(tap the link in our bio → T-62)\nOpen court or closed in your plans? 👇\nSave this for your next courtyard house.",
+  "hashtags": "#courtyard #courtyardhouse #passivedesign #sunpath #daylighting #sustainablearchitecture #indianarchitecture #chowk #solarstudy #architecture #architect #architecturestudent #architecturetools #freetools #smarttoolseveryweek",
+  "alt": [
+   "Courtyard plan with the sunlit floor in yellow and the section with the sun ray over the wall",
+   "Full screenshot of the Courtyard Sun Penetration tool",
+   "Feature list",
+   "Hour by hour table of sun altitude and sunlit floor",
+   "Four steps to use the tool",
+   "Tool running on a phone",
+   "Follow @smart_tools_every_week, link in bio"
+  ]
+ },
+ {
+  "date": "2027-01-29",
+  "slug": "mezzanine-headroom",
+  "no": "T-63",
+  "name": "Mezzanine & Loft Headroom",
+  "slides": [
+   {
+    "t": "hook",
+    "title": "Is half the height the right level for a mezzanine?",
+    "sub": "Free Mezzanine & Loft Headroom tool. Headroom above and below, and the levels that work.",
+    "img": "mezzanine-headroom_views.png"
+   },
+   {
+    "t": "shot",
+    "kicker": "The tool",
+    "title": "Mezzanine & Loft Headroom, live",
+    "img": "mezzanine-headroom_top.png"
+   },
+   {
+    "t": "list",
+    "kicker": "What it does",
+    "title": "What you get",
+    "items": [
+     "Headroom below and above",
+     "Range of levels that work",
+     "Mezzanine cover of the floor",
+     "Every level in a table"
+    ]
+   },
+   {
+    "t": "shot",
+    "kicker": "Every level",
+    "title": "Pass or fail at each height",
+    "img": "mezzanine-headroom_data.png"
+   },
+   {
+    "t": "steps",
+    "kicker": "How to use",
+    "title": "Four steps",
+    "items": [
+     "Enter the total height",
+     "Add slab and ceiling drops",
+     "Set the minimum headrooms",
+     "Move the level"
+    ]
+   },
+   {
+    "t": "phone",
+    "kicker": "On site",
+    "title": "Works on your phone and offline.",
+    "img": "mezzanine-headroom_phone.png"
+   },
+   {
+    "t": "cta"
+   }
+  ],
+  "caption": "Is half the height the right level for a mezzanine? 🪜\nNew free tool: Mezzanine & Loft Headroom.\nEnter the room height and floor build-up. It gives headroom below and above and the levels that pass.\n✅ Section with people to scale\n✅ Range of levels that pass\n✅ Floor cover check\n⬇️ Free download / use online:\nsimplyrendered.github.io/smart-tools/mezzanine-headroom\n(tap the link in our bio → T-63)\nWhat headroom do you design for? 👇\nSave this for your next double-height room.",
+  "hashtags": "#mezzanine #mezzaninefloor #loftdesign #doubleheight #headroom #interiorarchitecture #apartmentdesign #smallspaces #spaceplanning #architecture #architect #architecturestudent #architecturetools #freetools #smarttoolseveryweek",
+  "alt": [
+   "Section of a double-height room with a mezzanine, two people to scale and the headroom dimensions",
+   "Full screenshot of the Mezzanine and Loft Headroom tool",
+   "Feature list",
+   "Table of mezzanine levels with headroom below and above",
+   "Four steps to use the tool",
+   "Tool running on a phone",
+   "Follow @smart_tools_every_week, link in bio"
+  ]
+ }
+]

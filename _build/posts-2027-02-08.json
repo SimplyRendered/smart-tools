@@ -1,0 +1,206 @@
+[
+ {
+  "date": "2027-02-08",
+  "slug": "beam-diagrams",
+  "no": "T-67",
+  "name": "Beam Diagrams",
+  "slides": [
+   {
+    "t": "hook",
+    "title": "Is the max moment always wL²/8 + PL/4?",
+    "sub": "Free Beam Diagrams tool. Shear force and bending moment, drawn as you type.",
+    "img": "beam-diagrams_views.png"
+   },
+   {
+    "t": "shot",
+    "kicker": "The tool",
+    "title": "Beam Diagrams, live",
+    "img": "beam-diagrams_top.png"
+   },
+   {
+    "t": "list",
+    "kicker": "What it does",
+    "title": "What you get",
+    "items": [
+     "Support reactions",
+     "Shear force diagram",
+     "Bending moment diagram",
+     "Where the maximum really is"
+    ]
+   },
+   {
+    "t": "shot",
+    "kicker": "Check the shortcut",
+    "title": "Peaks at different places don't add",
+    "img": "beam-diagrams_data.png"
+   },
+   {
+    "t": "steps",
+    "kicker": "How to use",
+    "title": "Four steps",
+    "items": [
+     "Pick the beam type",
+     "Enter the span",
+     "Add the loads",
+     "Read the diagrams"
+    ]
+   },
+   {
+    "t": "phone",
+    "kicker": "On site",
+    "title": "Works on your phone and offline.",
+    "img": "beam-diagrams_phone.png"
+   },
+   {
+    "t": "cta"
+   }
+  ],
+  "caption": "Is the max moment always wL²/8 + PL/4? 📐\nNew free tool: Beam Diagrams.\nEnter span and loads. It draws shear and moment and marks where the real maximum is.\n✅ Simply supported, overhang, cantilever\n✅ UDL plus two point loads\n✅ Reactions and values table\n⬇️ Free download / use online:\nsimplyrendered.github.io/smart-tools/beam-diagrams\n(tap the link in our bio → T-67)\nSFD or BMD: which trips you up? 👇\nSave this for your structures exam.",
+  "hashtags": "#bendingmoment #shearforce #sfdbmd #structuralanalysis #beamdesign #structures #strengthofmaterials #statics #civilengineering #architecture #architect #architecturestudent #architecturetools #freetools #smarttoolseveryweek",
+  "alt": [
+   "Beam with a uniform load and a point load above its shear force and bending moment diagrams",
+   "Full screenshot of the Beam Diagrams tool",
+   "Feature list",
+   "Table showing each load's own peak and its value where the combined maximum occurs",
+   "Four steps to use the tool",
+   "Tool running on a phone",
+   "Follow @smart_tools_every_week, link in bio"
+  ]
+ },
+ {
+  "date": "2027-02-10",
+  "slug": "plywood-cut",
+  "no": "T-68",
+  "name": "Plywood Cutting Layout",
+  "slides": [
+   {
+    "t": "hook",
+    "title": "Total area ÷ 8 × 4 = sheets to order?",
+    "sub": "Free Plywood Cutting Layout. Every part placed on the sheet, with the saw kerf.",
+    "img": "plywood-cut_views.png"
+   },
+   {
+    "t": "shot",
+    "kicker": "The tool",
+    "title": "Plywood Cutting Layout, live",
+    "img": "plywood-cut_top.png"
+   },
+   {
+    "t": "list",
+    "kicker": "What it does",
+    "title": "What you get",
+    "items": [
+     "Sheets needed, with the saw kerf",
+     "A drawing of every sheet",
+     "Cut list and sheet numbers",
+     "Left-over area per sheet"
+    ]
+   },
+   {
+    "t": "shot",
+    "kicker": "Sheet by sheet",
+    "title": "What is cut from each board",
+    "img": "plywood-cut_data2.png"
+   },
+   {
+    "t": "steps",
+    "kicker": "How to use",
+    "title": "Four steps",
+    "items": [
+     "Pick the sheet size",
+     "Set kerf and grain",
+     "Type part sizes and quantity",
+     "Read the layout"
+    ]
+   },
+   {
+    "t": "phone",
+    "kicker": "On site",
+    "title": "Works on your phone and offline.",
+    "img": "plywood-cut_phone.png"
+   },
+   {
+    "t": "cta"
+   }
+  ],
+  "caption": "Total area ÷ 8 × 4 = sheets to order? 🪚\nNew free tool: Plywood Cutting Layout.\nType your part sizes. It lays them on the sheets with the saw kerf and shows the real count.\n✅ Every cut piece drawn\n✅ Grain lock and edge trim\n✅ Left-over area per sheet\n⬇️ Free download / use online:\nsimplyrendered.github.io/smart-tools/plywood-cut\n(tap the link in our bio → T-68)\nHow much ply wastage do you allow? 👇\nSave this for your next wardrobe job.",
+  "hashtags": "#plywood #cutlist #cuttingplan #plywoodfurniture #modularfurniture #wardrobedesign #carpentry #joinery #interiordesign #architecture #architect #architecturestudent #architecturetools #freetools #smarttoolseveryweek",
+  "alt": [
+   "Four plywood sheets with colour-coded wardrobe parts laid out on them",
+   "Full screenshot of the Plywood Cutting Layout tool",
+   "Feature list",
+   "Table of the parts on each sheet, percentage used and left-over area",
+   "Four steps to use the tool",
+   "Tool running on a phone",
+   "Follow @smart_tools_every_week, link in bio"
+  ]
+ },
+ {
+  "date": "2027-02-12",
+  "slug": "lrv-contrast",
+  "no": "T-69",
+  "name": "Colour Contrast (LRV)",
+  "slides": [
+   {
+    "t": "hook",
+    "title": "Different colours, so the door stands out?",
+    "sub": "Free Colour Contrast (LRV) checker for doors, walls, floors and fittings.",
+    "img": "lrv-contrast_views.png"
+   },
+   {
+    "t": "shot",
+    "kicker": "The tool",
+    "title": "Colour Contrast (LRV), live",
+    "img": "lrv-contrast_top.png"
+   },
+   {
+    "t": "list",
+    "kicker": "What it does",
+    "title": "What you get",
+    "items": [
+     "Estimated LRV of each colour",
+     "Five contrast checks",
+     "The room with colour removed",
+     "Finishes that pass on your wall"
+    ]
+   },
+   {
+    "t": "shot",
+    "kicker": "The checks",
+    "title": "Every pair, with its LRV difference",
+    "img": "lrv-contrast_data.png"
+   },
+   {
+    "t": "steps",
+    "kicker": "How to use",
+    "title": "Four steps",
+    "items": [
+     "Pick the wall colour",
+     "Pick door, floor and fittings",
+     "Type measured LRVs if known",
+     "Fix the pairs that fail"
+    ]
+   },
+   {
+    "t": "phone",
+    "kicker": "On site",
+    "title": "Works on your phone and offline.",
+    "img": "lrv-contrast_phone.png"
+   },
+   {
+    "t": "cta"
+   }
+  ],
+  "caption": "Different colours, so the door stands out? 🎨\nNew free tool: Colour Contrast (LRV).\nPick wall, door and floor colours. It estimates LRV, checks contrast and removes the colour.\n✅ Door, floor, frame, handle, switch\n✅ Greyscale view of the room\n✅ Measured LRVs can be typed in\n⬇️ Free download / use online:\nsimplyrendered.github.io/smart-tools/lrv-contrast\n(tap the link in our bio → T-69)\nDo you check LRV when picking paint? 👇\nSave this for your next finish schedule.",
+  "hashtags": "#lrv #colourcontrast #universaldesign #accessibledesign #accessibility #inclusivedesign #lightreflectancevalue #interiordesign #healthcaredesign #architecture #architect #architecturestudent #architecturetools #freetools #smarttoolseveryweek",
+  "alt": [
+   "A green wall with a terracotta door shown in colour and in greyscale, where the door nearly disappears",
+   "Full screenshot of the Colour Contrast checker",
+   "Feature list",
+   "Table of colour pairs with LRV difference and pass or fail",
+   "Four steps to use the tool",
+   "Tool running on a phone",
+   "Follow @smart_tools_every_week, link in bio"
+  ]
+ }
+]

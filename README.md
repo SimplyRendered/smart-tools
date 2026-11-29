@@ -63,5 +63,17 @@ Live: https://simplyrendered.github.io/smart-tools/
 | T-55 | Hip Roof Geometry | [open](https://simplyrendered.github.io/smart-tools/hip-roof/) | [hip-roof.html](hip-roof/hip-roof.html) |
 | T-56 | Bi-fold Door Planner | [open](https://simplyrendered.github.io/smart-tools/bifold-door/) | [bifold-door.html](bifold-door/bifold-door.html) |
 | T-57 | Brick Bond Planner | [open](https://simplyrendered.github.io/smart-tools/brick-bond/) | [brick-bond.html](brick-bond/brick-bond.html) |
+| T-58 | Glass Pane Weight | [open](https://simplyrendered.github.io/smart-tools/glass-weight/) | [glass-weight.html](glass-weight/glass-weight.html) |
+| T-59 | Polygon Setting-out | [open](https://simplyrendered.github.io/smart-tools/polygon-setout/) | [polygon-setout.html](polygon-setout/polygon-setout.html) |
+| T-60 | Sloped Footing Volume | [open](https://simplyrendered.github.io/smart-tools/footing-volume/) | [footing-volume.html](footing-volume/footing-volume.html) |
+| T-61 | Wardrobe Layout Planner | [open](https://simplyrendered.github.io/smart-tools/wardrobe-layout/) | [wardrobe-layout.html](wardrobe-layout/wardrobe-layout.html) |
+| T-62 | Courtyard Sun Penetration | [open](https://simplyrendered.github.io/smart-tools/courtyard-sun/) | [courtyard-sun.html](courtyard-sun/courtyard-sun.html) |
+| T-63 | Mezzanine & Loft Headroom | [open](https://simplyrendered.github.io/smart-tools/mezzanine-headroom/) | [mezzanine-headroom.html](mezzanine-headroom/mezzanine-headroom.html) |
+| T-64 | Roof Truss Lengths | [open](https://simplyrendered.github.io/smart-tools/truss-lengths/) | [truss-lengths.html](truss-lengths/truss-lengths.html) |
+| T-65 | Combined Footing Sizing | [open](https://simplyrendered.github.io/smart-tools/combined-footing/) | [combined-footing.html](combined-footing/combined-footing.html) |
+| T-66 | Ellipse Setting-out | [open](https://simplyrendered.github.io/smart-tools/ellipse-setout/) | [ellipse-setout.html](ellipse-setout/ellipse-setout.html) |
+| T-67 | Beam Diagrams | [open](https://simplyrendered.github.io/smart-tools/beam-diagrams/) | [beam-diagrams.html](beam-diagrams/beam-diagrams.html) |
+| T-68 | Plywood Cutting Layout | [open](https://simplyrendered.github.io/smart-tools/plywood-cut/) | [plywood-cut.html](plywood-cut/plywood-cut.html) |
+| T-69 | Colour Contrast (LRV) | [open](https://simplyrendered.github.io/smart-tools/lrv-contrast/) | [lrv-contrast.html](lrv-contrast/lrv-contrast.html) |
 
 Each app is a single self-contained HTML file. Download it and open it in any browser; it works offline.

@@ -1,0 +1,206 @@
+[
+ {
+  "date": "2027-02-01",
+  "slug": "truss-lengths",
+  "no": "T-64",
+  "name": "Roof Truss Lengths",
+  "slides": [
+   {
+    "t": "hook",
+    "title": "Is the rafter just half the span?",
+    "sub": "Free Roof Truss Lengths tool. True length and angle of every rafter, tie and web.",
+    "img": "truss-lengths_views.png"
+   },
+   {
+    "t": "shot",
+    "kicker": "The tool",
+    "title": "Roof Truss Lengths, live",
+    "img": "truss-lengths_top.png"
+   },
+   {
+    "t": "list",
+    "kicker": "What it does",
+    "title": "What you get",
+    "items": [
+     "True length of every member",
+     "Angle for each cut",
+     "Total timber per truss",
+     "Stock lengths and offcut"
+    ]
+   },
+   {
+    "t": "shot",
+    "kicker": "Cutting schedule",
+    "title": "Every member, ready to cut",
+    "img": "truss-lengths_data.png"
+   },
+   {
+    "t": "steps",
+    "kicker": "How to use",
+    "title": "Four steps",
+    "items": [
+     "Enter span and pitch",
+     "Pick the truss pattern",
+     "Set trusses and stock length",
+     "Read the cutting schedule"
+    ]
+   },
+   {
+    "t": "phone",
+    "kicker": "On site",
+    "title": "Works on your phone and offline.",
+    "img": "truss-lengths_phone.png"
+   },
+   {
+    "t": "cta"
+   }
+  ],
+  "caption": "Is the rafter just half the span? 🏠\nNew free tool: Roof Truss Lengths.\nEnter the span and pitch and pick the truss. It gives the true length and angle of every member and the stock to order.\n✅ King post, W, Howe and Pratt\n✅ Live truss elevation\n✅ Cutting schedule and stock lengths\n⬇️ Free download / use online:\nsimplyrendered.github.io/smart-tools/truss-lengths\n(tap the link in our bio → T-64)\nWhich truss do you detail most? 👇\nSave this for your next roof framing plan.",
+  "hashtags": "#trusses #rooftruss #finktruss #howetruss #prattruss #kingpost #roofframing #timberframe #roofdesign #structuraldesign #architecture #architect #architecturestudent #architecturetools #freetools #smarttoolseveryweek",
+  "alt": [
+   "Roof truss elevation with every member length marked",
+   "Full screenshot of the Roof Truss Lengths tool",
+   "Feature list",
+   "Cutting schedule table with member lengths, angles and quantities",
+   "Four steps to use the tool",
+   "Tool running on a phone",
+   "Follow @smart_tools_every_week, link in bio"
+  ]
+ },
+ {
+  "date": "2027-02-03",
+  "slug": "combined-footing",
+  "no": "T-65",
+  "name": "Combined Footing Sizing",
+  "slides": [
+   {
+    "t": "hook",
+    "title": "Where does a two-column footing go?",
+    "sub": "Free Combined Footing Sizing tool. Length, width, shear and moment for two columns.",
+    "img": "combined-footing_views.png"
+   },
+   {
+    "t": "shot",
+    "kicker": "The tool",
+    "title": "Combined Footing Sizing, live",
+    "img": "combined-footing_top.png"
+   },
+   {
+    "t": "list",
+    "kicker": "What it does",
+    "title": "What you get",
+    "items": [
+     "Footing length and width",
+     "Even pressure, not a guess",
+     "Shear and moment diagrams",
+     "Centred vs correct placement"
+    ]
+   },
+   {
+    "t": "shot",
+    "kicker": "Compare",
+    "title": "Centred vs placed on the load",
+    "img": "combined-footing_data.png"
+   },
+   {
+    "t": "steps",
+    "kicker": "How to use",
+    "title": "Four steps",
+    "items": [
+     "Enter the two column loads",
+     "Set spacing and column sizes",
+     "Enter safe bearing capacity",
+     "Read length, width and moment"
+    ]
+   },
+   {
+    "t": "phone",
+    "kicker": "On site",
+    "title": "Works on your phone and offline.",
+    "img": "combined-footing_phone.png"
+   },
+   {
+    "t": "cta"
+   }
+  ],
+  "caption": "Where does a two-column footing go? 🏗️\nNew free tool: Combined Footing Sizing.\nEnter two column loads, the spacing and the bearing capacity. It places the footing for even pressure.\n✅ Load resultant at the centroid\n✅ Even soil pressure checked\n✅ Shear and moment diagrams\n⬇️ Free download / use online:\nsimplyrendered.github.io/smart-tools/combined-footing\n(tap the link in our bio → T-65)\nCombined or isolated footings on your site? 👇\nSave this for your next foundation plan.",
+  "hashtags": "#combinedfooting #foundationdesign #footing #structuralengineering #civilengineering #soilbearing #shearforce #bendingmoment #reinforcedconcrete #sitework #architecture #architect #architecturestudent #architecturetools #freetools #smarttoolseveryweek",
+  "alt": [
+   "Footing section with soil pressure, shear and moment diagrams",
+   "Full screenshot of the Combined Footing Sizing tool",
+   "Feature list",
+   "Table comparing a correctly placed footing with one centred on the columns",
+   "Four steps to use the tool",
+   "Tool running on a phone",
+   "Follow @smart_tools_every_week, link in bio"
+  ]
+ },
+ {
+  "date": "2027-02-05",
+  "slug": "ellipse-setout",
+  "no": "T-66",
+  "name": "Ellipse Setting-out",
+  "slides": [
+   {
+    "t": "hook",
+    "title": "Is an oval's perimeter really π × (a + b)?",
+    "sub": "Free Ellipse Setting-out tool. Pins, string, trammel marks, ordinates and true perimeter.",
+    "img": "ellipse-setout_views.png"
+   },
+   {
+    "t": "shot",
+    "kicker": "The tool",
+    "title": "Ellipse Setting-out, live",
+    "img": "ellipse-setout_top.png"
+   },
+   {
+    "t": "list",
+    "kicker": "What it does",
+    "title": "What you get",
+    "items": [
+     "Pin spacing and string loop",
+     "Trammel marks",
+     "Ordinates for site marking",
+     "True perimeter, four ways"
+    ]
+   },
+   {
+    "t": "shot",
+    "kicker": "Ordinates",
+    "title": "Every offset for site marking",
+    "img": "ellipse-setout_data.png"
+   },
+   {
+    "t": "steps",
+    "kicker": "How to use",
+    "title": "Four steps",
+    "items": [
+     "Enter long and short axes",
+     "Set the ordinate spacing",
+     "Slide the pencil to see the string",
+     "Read pins, string and ordinates"
+    ]
+   },
+   {
+    "t": "phone",
+    "kicker": "On site",
+    "title": "Works on your phone and offline.",
+    "img": "ellipse-setout_phone.png"
+   },
+   {
+    "t": "cta"
+   }
+  ],
+  "caption": "Is an oval's perimeter really π × (a + b)? ⭕\nNew free tool: Ellipse Setting-out.\nEnter the long and short axes. It gives pin spacing, string length, trammel marks, ordinates and the true perimeter.\n✅ Live string and pencil\n✅ Ordinates from the centre line\n✅ Four-arc oval gap shown\n⬇️ Free download / use online:\nsimplyrendered.github.io/smart-tools/ellipse-setout\n(tap the link in our bio → T-66)\nString, trammel or ordinates on site? 👇\nSave this for your next oval layout.",
+  "hashtags": "#ellipse #settingout #sitesetting #ovalroom #pergoladesign #landscapearchitecture #geometry #constructiondetails #layout #curveddesign #architecture #architect #architecturestudent #architecturetools #freetools #smarttoolseveryweek",
+  "alt": [
+   "Ellipse with foci, string, ordinates and a dashed four-arc oval",
+   "Full screenshot of the Ellipse Setting-out tool",
+   "Feature list",
+   "Table of ordinates with true and four-arc heights",
+   "Four steps to use the tool",
+   "Tool running on a phone",
+   "Follow @smart_tools_every_week, link in bio"
+  ]
+ }
+]

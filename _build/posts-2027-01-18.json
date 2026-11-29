@@ -1,0 +1,206 @@
+[
+ {
+  "date": "2027-01-18",
+  "slug": "glass-weight",
+  "no": "T-58",
+  "name": "Glass Pane Weight",
+  "slides": [
+   {
+    "t": "hook",
+    "title": "Can two people really carry that glass?",
+    "sub": "Free Glass Pane Weight tool. Weight per pane, kg/m² and the crew or suction cups to lift it.",
+    "img": "glass-weight_views.png"
+   },
+   {
+    "t": "shot",
+    "kicker": "The tool",
+    "title": "Glass Pane Weight, live",
+    "img": "glass-weight_top.png"
+   },
+   {
+    "t": "list",
+    "kicker": "What it does",
+    "title": "What you get",
+    "items": [
+     "Weight of every pane",
+     "kg/m² for any build-up",
+     "People and suction cups needed",
+     "Total weight for the order"
+    ]
+   },
+   {
+    "t": "shot",
+    "kicker": "Compare",
+    "title": "Same pane in 11 kinds of glass",
+    "img": "glass-weight_data.png"
+   },
+   {
+    "t": "steps",
+    "kicker": "How to use",
+    "title": "Four steps",
+    "items": [
+     "Enter the pane size",
+     "Pick the build-up",
+     "Set the lift limit",
+     "Read weight and crew"
+    ]
+   },
+   {
+    "t": "phone",
+    "kicker": "On site",
+    "title": "Works on your phone and offline.",
+    "img": "glass-weight_phone.png"
+   },
+   {
+    "t": "cta"
+   }
+  ],
+  "caption": "Can two people really carry that glass? 🪟\nNew free tool: Glass Pane Weight.\nEnter size and build-up: single, laminated or double glazed. Get kg per pane and the crew to lift it.\n✅ 2.5 kg per m² per mm of glass\n✅ Laminated, DGU and triple\n✅ Editable lift limit per person\n⬇️ Free download / use online:\nsimplyrendered.github.io/smart-tools/glass-weight\n(tap the link in our bio → T-58)\nBiggest pane on your current job? 👇\nSave this for your next glazing schedule.",
+  "hashtags": "#glass #glazing #doubleglazing #facadedesign #curtainwall #windows #glassinstallation #sitesafety #construction #architecture #architect #architecturestudent #architecturetools #freetools #smarttoolseveryweek",
+  "alt": [
+   "Glass pane elevation with five people needed to lift 108 kg",
+   "Full screenshot of the Glass Pane Weight tool",
+   "Feature list",
+   "Table of the same pane in 11 kinds of glass with weight, people and cups",
+   "Four steps to use the tool",
+   "Tool running on a phone",
+   "Follow @smart_tools_every_week, link in bio"
+  ]
+ },
+ {
+  "date": "2027-01-20",
+  "slug": "polygon-setout",
+  "no": "T-59",
+  "name": "Polygon Setting-out",
+  "slides": [
+   {
+    "t": "hook",
+    "title": "Is the radius of an octagon the side length?",
+    "sub": "Free Polygon Setting-out tool. Radius, across flats, mitre angle and corner coordinates.",
+    "img": "polygon-setout_views.png"
+   },
+   {
+    "t": "shot",
+    "kicker": "The tool",
+    "title": "Polygon Setting-out, live",
+    "img": "polygon-setout_top.png"
+   },
+   {
+    "t": "list",
+    "kicker": "What it does",
+    "title": "What you get",
+    "items": [
+     "Radius to every corner",
+     "Across flats and corners",
+     "Beam mitre angle",
+     "Coordinates and diagonals"
+    ]
+   },
+   {
+    "t": "shot",
+    "kicker": "On site",
+    "title": "Coordinates from the centre peg",
+    "img": "polygon-setout_data.png"
+   },
+   {
+    "t": "steps",
+    "kicker": "How to use",
+    "title": "Four steps",
+    "items": [
+     "Enter the number of sides",
+     "Give one size",
+     "Rotate the first corner",
+     "Peg out and check"
+    ]
+   },
+   {
+    "t": "phone",
+    "kicker": "On site",
+    "title": "Works on your phone and offline.",
+    "img": "polygon-setout_phone.png"
+   },
+   {
+    "t": "cta"
+   }
+  ],
+  "caption": "Is the radius of an octagon the side length? 🛖\nNew free tool: Polygon Setting-out.\nPick the sides and one size. Get the corner radius, beam mitre, area and site coordinates.\n✅ Any polygon, 3 to 24 sides\n✅ Corner coordinates from a centre peg\n✅ Diagonal checks to tape on site\n⬇️ Free download / use online:\nsimplyrendered.github.io/smart-tools/polygon-setout\n(tap the link in our bio → T-59)\nHexagon or octagon gazebo? 👇\nSave this for your next pavilion.",
+  "hashtags": "#gazebo #pavilion #octagon #settingout #landscapearchitecture #geometry #pergola #timberframe #sitework #architecture #architect #architecturestudent #architecturetools #freetools #smarttoolseveryweek",
+  "alt": [
+   "Octagon setting-out plan with radius, inradius and numbered corners",
+   "Full screenshot of the Polygon Setting-out tool",
+   "Feature list",
+   "Table of corner coordinates measured from the centre peg",
+   "Four steps to use the tool",
+   "Tool running on a phone",
+   "Follow @smart_tools_every_week, link in bio"
+  ]
+ },
+ {
+  "date": "2027-01-22",
+  "slug": "footing-volume",
+  "no": "T-60",
+  "name": "Sloped Footing Volume",
+  "slides": [
+   {
+    "t": "hook",
+    "title": "Do you average the ends of a sloped footing?",
+    "sub": "Free Sloped Footing Volume tool. Exact prismoidal volume, cement, sand and aggregate.",
+    "img": "footing-volume_views.png"
+   },
+   {
+    "t": "shot",
+    "kicker": "The tool",
+    "title": "Sloped Footing Volume, live",
+    "img": "footing-volume_top.png"
+   },
+   {
+    "t": "list",
+    "kicker": "What it does",
+    "title": "What you get",
+    "items": [
+     "Exact sloped volume",
+     "Shortcut error shown",
+     "Cement bags, sand, aggregate",
+     "PCC bed under the footing"
+    ]
+   },
+   {
+    "t": "shot",
+    "kicker": "The working",
+    "title": "Every formula, one footing",
+    "img": "footing-volume_data.png"
+   },
+   {
+    "t": "steps",
+    "kicker": "How to use",
+    "title": "Four steps",
+    "items": [
+     "Enter the base size",
+     "Enter the top size",
+     "Set depths and count",
+     "Pick the mix"
+    ]
+   },
+   {
+    "t": "phone",
+    "kicker": "On site",
+    "title": "Works on your phone and offline.",
+    "img": "footing-volume_phone.png"
+   },
+   {
+    "t": "cta"
+   }
+  ],
+  "caption": "Do you average the ends of a sloped footing? 🏗️\nNew free tool: Sloped Footing Volume.\nEnter base, top and depths. Get the exact concrete volume plus cement, sand and aggregate.\n✅ Prismoidal formula, not the shortcut\n✅ Live 3D view and section\n✅ PCC bed and mix included\n⬇️ Free download / use online:\nsimplyrendered.github.io/smart-tools/footing-volume\n(tap the link in our bio → T-60)\nWhich mix do you take off for footings? 👇\nSave this for your next estimate.",
+  "hashtags": "#footing #foundation #estimation #quantitysurvey #concrete #civilengineering #construction #costing #rcc #architecture #architect #architecturestudent #architecturetools #freetools #smarttoolseveryweek",
+  "alt": [
+   "3D view and section of a sloped footing with the mid-section marked",
+   "Full screenshot of the Sloped Footing Volume tool",
+   "Feature list",
+   "Table of the volume working for one footing",
+   "Four steps to use the tool",
+   "Tool running on a phone",
+   "Follow @smart_tools_every_week, link in bio"
+  ]
+ }
+]
